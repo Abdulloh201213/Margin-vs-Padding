@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Margin vs Padding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.page {
+    background-color: #2f5f5a;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+
+.title {
+    text-align: center;
+    color: white;
+    background-color: #4b1c1c;
+    padding: 15px 30px;
+    width: fit-content;
+    margin: 0 auto 40px;
+    border: 3px solid #2aa6ff;
+}
+
+
+.margin-box {
+    margin: 40px auto;        
+    width: 80%;
+}
+
+
+.border-box {
+    border: 10px solid red;     
+    background-color: black;
+    padding: 25px;              
+}
+
+
+.content-box {
+    background-color: #2ef0c5;
+    padding: 25px;              
+    margin-bottom: 20px;
+}
+
+.content-box:last-child {
+    margin-bottom: 0;
+}
+
+.content-box p {
+    margin: 0;
+    color: black;
+    font-size: 15px;
+    line-height: 1.6;
+}
+</style>
+
+<div class="page">
+
+    <h1 class="title">Margin vs Padding</h1>
+
+    <div class="margin-box">
+        <div class="border-box">
+
+            <div class="content-box">
+                <p>
+                    Model qismlarining tavsifi:<br><br>
+                    <b>Content</b> – blokning kontenti, ya’ni matn va rasmlar joylashadigan qismi.<br>
+                    <b>Padding</b> – content atrofidagi ichki bo‘sh joy.<br>
+                    <b>Border</b> – content va padding atrofidagi chiziq.<br>
+                    <b>Margin</b> – border tashqarisidagi bo‘sh joy.
+                </p>
+            </div>
+
+            <div class="content-box">
+                <p>
+                    Model qismlarining tavsifi:<br><br>
+                    <b>Content</b> – blokning kontenti, ya’ni matn va rasmlar joylashadigan qismi.<br>
+                    <b>Padding</b> – content atrofidagi ichki bo‘sh joy.<br>
+                    <b>Border</b> – content va padding atrofidagi chiziq.<br>
+                    <b>Margin</b> – border tashqarisidagi bo‘sh joy.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+</body>
+</html>
